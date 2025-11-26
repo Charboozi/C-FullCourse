@@ -1,0 +1,10 @@
+# Ignore build artifacts
+*.exe
+*.obj
+*.o
+*.dll
+*.so
+*.a
+/build/
+tempCodeRunnerFile.hpp
+tempCodeRunnerFile.cpp

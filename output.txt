@@ -1,0 +1,2 @@
+This goes inside output.txt
+Value: 123
